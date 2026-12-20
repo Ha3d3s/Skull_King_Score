@@ -1,5 +1,5 @@
 // Service worker : l'appli fonctionne hors-ligne. Incrémente VERSION à chaque mise à jour des fichiers.
-const VERSION = 'sks-v2';
+const VERSION = 'sks-v3';
 const CORE = [
   './', 'index.html', 'manifest.webmanifest', 'css/style.css',
   'js/app.js', 'js/nav.js', 'js/gamelib.js', 'js/views/shared.js', 'js/views/wizard.js', 'js/views/game.js', 'js/views/results.js', 'js/views/stats.js', 'js/views/home.js', 'js/ui.js', 'js/icons.js', 'js/avatars.js', 'js/data.js', 'js/scoring.js', 'js/stats.js',
